@@ -1,9 +1,9 @@
-# NetworkWalks Cybersecurity Internship – Week 3
+NetworkWalks Cybersecurity Internship – Week 3
 
-## Project Title
+Project Title
 **Password Cracking and Recovery**
 
-## Project Overview
+Project Overview
 This repository documents my Week 3 practical activities as part of the NetworkWalks Cybersecurity Internship (Batch B084).
 
 The project focused on password recovery using John the Ripper (JTR), Johnny and NetworkWalks online password-cracking tools.
