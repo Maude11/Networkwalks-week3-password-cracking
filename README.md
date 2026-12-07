@@ -52,3 +52,12 @@ The exercises gave me a better understanding of how password recovery works and 
 **Programme:** NetworkWalks Cybersecurity Internship  
 **Batch:** B084  
 **Project:** Week 3
+
+
+<img width="1350" height="1122" alt="PasswordCrack2 PNG3" src="https://github.com/user-attachments/assets/8c7b120d-8fb5-4ce1-ac0f-076f987e5334" />
+<img width="997" height="1264" alt="PasswordCrack2" src="https://github.com/user-attachments/assets/b5325bb8-ce54-4695-9fee-1c8acabf3b97" />
+<img width="2546" height="1439" alt="JohnHash-Password1" src="https://github.com/user-attachments/assets/e3190ca4-e670-4eb6-85d7-d649f59fa4e5" />
+<img width="1789" height="1075" alt="HashCal2" src="https://github.com/user-attachments/assets/348d9c2f-e39b-4fde-9c72-ec49d786a813" />
+<img width="1408" height="1227" alt="HashCal" src="https://github.com/user-attachments/assets/1bd990ec-ac91-41e9-85eb-b1c4c4a79bbf" />
+<img width="1530" height="1246" alt="John_the_Ripper" src="https://github.com/user-attachments/assets/6d02568d-ff07-4f67-9da3-78d799622d64" />
+
